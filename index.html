@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keley Financeiro</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>🍰 Keley Financeiro</h1>
+        <p>Julho de 2026</p>
+    </header>
+
+    <main>
+
+        <section class="cards">
+
+            <div class="card entrada">
+                <h2>Entradas</h2>
+                <span id="totalEntradas">R$ 0,00</span>
+            </div>
+
+            <div class="card saida">
+                <h2>Saídas</h2>
+                <span id="totalSaidas">R$ 0,00</span>
+            </div>
+
+            <div class="card lucro">
+                <h2>Lucro</h2>
+                <span id="totalLucro">R$ 0,00</span>
+            </div>
+
+        </section>
+
+        <section class="acoes">
+
+            <button id="btnEntrada">
+                ➕ Registrar Entrada
+            </button>
+
+            <button id="btnSaida">
+                ➖ Registrar Saída
+            </button>
+
+        </section>
+
+        <section class="historico">
+
+            <h2>Últimos lançamentos</h2>
+
+            
+<div id="listaLancamentos">
+    <!-- preenchido dinamicamente pelo script.js -->
+</div>
+
+        </section>
+
+    </main>
+
+    <!-- ===================== -->
+    <!-- MODAL -->
+    <!-- ===================== -->
+    <div class="modal" id="modalEntrada">
+
+        <div class="modal-content">
+
+            <h2>Nova Entrada</h2>
+
+            <!-- ENTRADA -->
+            <div id="areaEntrada">
+
+                <label>Produto</label>
+                <select id="produto">
+                    <option value="230">Chocolatudo 2,5kg</option>
+                    <option value="150">Kit 1</option>
+                    <option value="190">Bombons Cento</option>
+                </select>
+
+            </div>
+
+            <!-- SAÍDA (NOVO TÍTULO LIVRE) -->
+            <div id="areaSaida" style="display:none;">
+
+                <label>Título do Gasto</label>
+                <input type="text" id="tituloSaida" placeholder="Ex: Mercado, Gasolina, Embalagens">
+
+            </div>
+
+            <label>Valor</label>
+            <input type="number" id="valor" placeholder="0,00">
+
+            <label>Forma de Pagamento</label>
+            <select id="formaPagamento">
+                <option>Pix</option>
+                <option>Dinheiro</option>
+                <option>Débito</option>
+                <option>Crédito</option>
+            </select>
+
+            <label>Descrição</label>
+            <textarea id="descricao"></textarea>
+
+            <div class="botoes">
+
+                <button onclick="fecharModal()">Cancelar</button>
+
+                <button id="btnSalvarEntrada">
+                    Salvar
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
